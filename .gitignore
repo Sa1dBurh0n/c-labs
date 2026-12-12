@@ -1,0 +1,21 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.dll
+
+# Build / IDE files
+build/
+*.layout
+*.depend
+.vscode/
+.idea/
+*.cbp
+*.codeblocks
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
